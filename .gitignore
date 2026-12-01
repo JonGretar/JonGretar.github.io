@@ -1,17 +1,1 @@
-/.quarto/
-/.venv/
-requirements.txt
-.Rproj.user
-.Rhistory
-.RData
-.Ruserdata
-scratch
-rsconnect
 .DS_Store
-*_cache
-issues
-dev
-reference
-README.html
-README_files/
-

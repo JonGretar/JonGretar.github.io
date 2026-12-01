@@ -1,7 +1,9 @@
+# jongretar.com
 
-A personal website:
+Open `index.html` directly to preview the site. GitHub Pages deploys the checked-in HTML, CSS, custom domain, and WebFinger endpoint on pushes to `main`.
 
-⚒️ Visit [http://JonGretar.com/](http://JonGretar.com/) to view it.
+After changing Tailwind classes in `index.html`, regenerate the stylesheet from the repository root:
 
-
-⚒️ created with [Quarto](https://quarto.org/).
+```sh
+npx --yes tailwindcss@3.4.19 --content ./index.html --output styles.css --minify
+```
